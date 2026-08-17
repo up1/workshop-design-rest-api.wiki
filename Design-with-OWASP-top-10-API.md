@@ -15,6 +15,7 @@ try to attack
 
 **The Fix (After)**
 * Always validate authorization against the authenticated user's session
+* Use UUID
 ```
 // Pseudo-code
 const account = await db.accounts.findById(req.params.account_id);
